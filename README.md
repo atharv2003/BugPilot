@@ -241,15 +241,11 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - **JWT** - Authentication
 - **Bcrypt** - Password hashing
 
-## 📞 Support
 
-- **Issues**: [GitHub Issues](https://github.com/yourusername/BugPilot/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/yourusername/BugPilot/discussions)
-- **Email**: your.email@example.com
 
 ---
 
 <div align="center">
-  <p>Made with ❤️ by the BugPilot Team</p>
+  <p>Made with ❤️ by the Atharv</p>
   <p>⭐ Star this repository if you found it helpful!</p>
 </div>
